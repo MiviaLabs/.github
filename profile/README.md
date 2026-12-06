@@ -1,23 +1,34 @@
-# MiviaLabs 👋
+# MiviaLabs
 
 [https://mivialabs.com](https://mivialabs.com)
 
-Key areas of work:
-- AI-native software engineering platforms
-- Autonomous engineering workflows for planning, implementation, testing and code review
-- Engineering productivity and delivery automation
-- Multi-agent AI systems and developer tooling
-- Cloud-native platforms and distributed systems
-- Architecture and delivery of business-critical and national-scale software systems
-- Engineering turnaround and delivery recovery
-- Technical strategy, AI transformation and engineering leadership
+MiviaLabs LLC is a software studio and publisher. It builds software for other companies and releases its own Android apps and games.
 
-Design and build engineering systems that enable organizations to increase delivery capacity, standardize software development workflows, and improve engineering quality through AI-assisted automation.
+## Apps and games
 
-Architect and lead the delivery of complex, cloud-native platforms and mission-critical software systems, including national-scale infrastructure where reliability, security and operational resilience are essential.
+- [FitCraft](https://mivialabs.com/fitcraft): pipe offset calculator with 1:1 wrap templates, job sheets and cut lists for fitters
+- [Cut Ticket](https://mivialabs.com/cutticket): cut lists for bar, tube and pipe, with the stock to buy
+- [CabinetForge](https://mivialabs.com/cabinetforge): frameless cabinet plans, sheet cut layouts and drawings
+- [SiteProof](https://mivialabs.com/siteproof): photo site reports to PDF, built on the phone
+- [PrintScale](https://mivialabs.com/printscale): tile a poster across plain paper, with a scale check
+- [Bawal Utang](https://mivialabs.com/bawalutang): a pixel-art sari-sari store sim set in a Manila looban
 
-Lead engineering recovery and turnaround initiatives for high-risk software programs by assessing delivery risks, redefining technical architecture and scope, establishing realistic execution plans, rebuilding engineering organizations through rapid hiring and automations, and restoring predictable delivery for business-critical projects.
+The apps are free to start, with Pro as a one-time purchase and no subscription. None needs an account or shows ads.
 
-Define engineering operating models, technical strategy, delivery processes and engineering metrics to support scalable product organizations.
+## Services
 
-Lead cross-functional initiatives spanning engineering, product and operations, translating business goals into measurable engineering execution.
+- **Web apps**: customer products and internal tools in Next.js, React and TypeScript
+- **Mobile apps**: customer apps in React Native
+- **Backends**: APIs, data and background work in Go, Node.js and PostgreSQL
+- **AI agents**: agents that use your tools and show what they did
+
+## Open source
+
+- [node-monorepo-boilerplate](https://github.com/MiviaLabs/node-monorepo-boilerplate): an Nx and pnpm monorepo starter for TypeScript services and web apps
+- [mivialabs-nestjs-boilerplate](https://github.com/MiviaLabs/mivialabs-nestjs-boilerplate): a NestJS API boilerplate with event sourcing, PostgreSQL, Redis, RabbitMQ and MinIO
+- [mivia-small-json](https://github.com/MiviaLabs/mivia-small-json): turn raw workflow records into strict JSON
+- [mivia-agent-skills](https://github.com/MiviaLabs/mivia-agent-skills): skills, doctrines and workflows for agentic software delivery
+
+## Contact
+
+- support@mivialabs.com
